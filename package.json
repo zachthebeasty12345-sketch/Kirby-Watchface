@@ -1,0 +1,16 @@
+{
+  "name": "kirby-dreamland-watchface",
+  "author": "ZachTheBeasty",
+  "version": "1.0.0",
+  "keywords": ["pebble-app"],
+  "private": true,
+  "dependencies": {},
+  "pebble": {
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": ["aplite"],
+    "watchapp": {
+      "watchface": true
+    }
+  }
+}
